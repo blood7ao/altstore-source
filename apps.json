@@ -25,6 +25,14 @@
       },
       "versions": [
         {
+          "version": "1.0.25",
+          "buildVersion": "25",
+          "date": "2026-09-07T13:11:00Z",
+          "localizedDescription": "支持角色聊天、配置 OpenAI 兼容接口、角色卡与聊天记录管理。",
+          "downloadURL": "https://8.138.233.235/ChatApp-v1.0.25.ipa",
+          "size": 10718927
+        },
+        {
           "version": "1.0.23",
           "buildVersion": "23",
           "date": "2026-09-07T12:50:12Z",
